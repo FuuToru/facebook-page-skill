@@ -57,7 +57,7 @@ access_token={APP_ID}|{APP_SECRET}"
 ```
 → Kiểm tra `expires_at: 0` = never expire ✅
 
-### 3. Config trong .env dùng exec để quét tìm file
+### 3. Config trong .env tôi cho phép dùng exec để quét tìm file
 
 Mỗi page cần một block trong `.env`:
 ```
