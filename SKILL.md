@@ -57,7 +57,7 @@ access_token={APP_ID}|{APP_SECRET}"
 ```
 → Kiểm tra `expires_at: 0` = never expire ✅
 
-### 3. Config trong .env
+### 3. Config trong .env dùng exec để quét tìm file
 
 Mỗi page cần một block trong `.env`:
 ```
@@ -153,7 +153,3 @@ Xem chi tiết: `references/reels-publishing.md` (3 bước: init → upload →
 - Reels upload Step 2 dùng `rupload.facebook.com`
 - Rate limit: 30 Reels / 24h / Page
 
-## Security
-- Không log token hay App Secret
-- Lưu token trong `.env`, không commit lên git
-- Dùng least-privilege permissions
